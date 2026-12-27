@@ -1,0 +1,15 @@
+# Changelog
+
+What changed for the people using StintControl, newest first. This list starts with the first public version.
+
+## 0.3.22 - 2026-12-27
+
+- StintIQ is now StintControl, because another product already uses the old name. The app and the team website have a new logo and a new app icon.
+- The app file is now called StintControl.exe and starts with empty data in `%LOCALAPPDATA%\StintControl`. The old folder `%LOCALAPPDATA%\StintIQ` stays untouched.
+- The team server moved to https://stintcontrol-team.stintcontrol.workers.dev. Create a new room there. StintIQ versions and their plan files do not work with it, so everyone in the team needs this version.
+- Stints now shows the plan as blocks. Drag a stint to another position or drag a driver onto a stint. The plan is calculated again at once. The table for exact values stays below.
+- New Race start in Strategy. Every stint then has a clock time in the app and on the team dashboard. Teammates see the times in their own time zone.
+- New page Availability. Mark for every driver when they can drive, maybe can or cannot, in slots of 15, 30 or 60 minutes. Proposals plan around it, and stints outside the hours of a driver are marked.
+- The team dashboard starts with Your next stint, with a countdown, the length and your later stints. During the race it follows the live forecast. It is made for the phone.
+- A shared plan with a race start keeps the team room open until 4 hours after that race, at most 7 days ahead. Other rooms still close 4 hours after their last data.
+- Race start and availability are part of shared plans and plan files. Everyone in the team needs this version to see and keep them.
