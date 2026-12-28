@@ -36,7 +36,7 @@ Everything you prepare is in **Race setup**. Everything you need while driving i
 Select **New race** at the top of **Race setup**. At the first start it opens by itself.
 
 1. Choose **Track**, **Layout** and **Car class**, then enter the **Race length**, the **Date** and the **Start time** of the green flag in your time zone. **Start now** enters the current time.
-2. Check **Tank size (L)**, **Transit (s)** and **Refill times**. The app offers the values of your earlier plan for the same track, layout and class. Without one it shows estimates that you need to check.
+2. Check **Tank size (L)**, **Transit (s)** and **Refill times**. The app offers the values of your earlier plan for the same track, layout and class. Without one it shows estimates that you need to check. **Available spare tyres** is optional. Count single tyres, without the set on the car at the start.
 3. Enter every driver with lap time and fuel per lap, and for LMGT3 and Hypercar also **VE per lap (%)**. Lap times can be entered as `1:10.5` or `70.5`.
 
 **Next** and **Create race** stay locked until all fields are filled in. The line above the buttons names the field to correct. **Create race** calculates the plan, saves it in **Plans** and opens **Stints**. The plan you had open stays in **Plans** as "Before new race". **Cancel** changes nothing.
@@ -86,7 +86,7 @@ You do not have to assign every stint. The app gives each stint a driver from th
 - Drag a driver name onto a block to give this stint to that driver.
 - Select a block and press Ctrl and the left or right arrow key to move it without the mouse.
 
-After the first change every stint has a fixed driver, so nothing else moves. **Choose drivers automatically** removes the fixed drivers again and keeps lap limits and tyres.
+After the first change every stint has a fixed driver, so nothing else moves. **Choose drivers automatically** hands the choice back to the app and keeps lap limits and tyres. The table then lists every stint with its driver, marked "(automatic)". These drivers can change when you change the plan.
 
 The table below the blocks holds the same choices for exact values:
 
@@ -98,7 +98,7 @@ The table below the blocks holds the same choices for exact values:
 
 To set the tyres of every stop at once, choose a **Tyre strategy** above the table and select **Set for all stops**. Drivers and lap limits stay as they are.
 
-Optional Min total, Max total and Max continuous (minutes) in Drivers and Spare tyres (individual wheels) in **Strategy** enable advisory planned-race checks in Rules. They do not enforce event rules, account for already driven time or automatically optimize assignments.
+Optional Min total, Max total and Max continuous (minutes) in Drivers and **Available spare tyres** in **Strategy** enable advisory planned-race checks in Rules. They do not enforce event rules, account for already driven time or automatically optimize assignments.
 
 You can take lap times from a finished session. Open **LMU results**, select **Open LMU results (.xml)**, pick a driver, then select **Add driver with this lap time**. Enter the fuel per lap in **Drivers** afterwards.
 
@@ -128,7 +128,7 @@ A driver without laps does not count for the rule and gains nothing. With the ru
 
 ### Qualifying driver
 
-Choose the **Qualifying driver** in **Stint generator**. With **This driver also starts the race** ticked, this driver gets stint 1 and the rotation continues from there. Clear it if someone else starts. A driver you choose for stint 1 in **Stints** always counts, and StintControl tells you when the two differ.
+Choose the **Qualifying driver** in **Stint generator**. With **This driver also starts the race** ticked, this driver gets stint 1 and the rotation continues from there. Clear it if someone else starts. A driver you choose for stint 1 in **Stints** always counts, and StintControl tells you when the two differ. The overview in **Strategy** shows the qualifying driver below the number of laps and stops.
 
 ### Race usage
 

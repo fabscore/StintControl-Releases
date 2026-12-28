@@ -2,6 +2,13 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.27 - 2026-12-28
+
+- Available spare tyres now sits right below Tank size in Strategy, and New race asks for it too. The overview shows how many of them the plan uses.
+- Choose drivers automatically lists every stint from the first one, with the driver the app chose.
+- Setting the tyres for all stops also lists the first stint.
+- The Strategy overview always shows the qualifying driver, or tells you that none is chosen.
+
 ## 0.3.26 - 2026-12-28
 
 - New race creates a race in three steps: track, class, length, date and start time, then the car, then the drivers. The dialog names the field that is still missing.
