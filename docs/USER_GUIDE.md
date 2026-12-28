@@ -17,11 +17,13 @@ Words in **bold** are names you will see in the app. The names and numbers in th
 
 You need Windows 10 or 11, 64-bit, and the .NET 8 Desktop Runtime for x64 from Microsoft.
 
-1. Download the ZIP file of the newest version from the [releases page](https://github.com/fabscore/StintControl-Releases/releases).
+1. Download the ZIP file of the newest version from `https://github.com/fabscore/StintControl-Releases/releases`.
 2. Extract the whole ZIP file into a folder of your choice.
 3. Open `StintControl.exe`.
 
-The app is not signed, so Windows may warn about an unknown publisher at the first start. To update, close the app and replace the files with those of the new version. Your plans and races are kept.
+The app is not signed, so Windows may warn about an unknown publisher at the first start.
+
+To update, close StintControl and replace the files with those of the new version. Your plans and races are kept.
 
 ## Plan a race
 
@@ -259,6 +261,7 @@ If a pit stop happened while StintControl was closed, use **Align live stint** t
 - **"Inputs changed"**: the **Strategy** table is hidden until you select **Calculate strategy**. The dashboard keeps using the last calculated plan until then.
 - **"Lane time unknown" after a stop**: StintControl did not see the whole pit visit. The stop still counts. If the stint number is wrong, use **Align live stint**.
 - **"Race not saved"**: Windows could not write the file, for example because the disk is full. StintControl keeps trying.
+- **Files cannot be replaced during an update**: StintControl is still open. Close it and try again.
 
 ## Where your data is
 

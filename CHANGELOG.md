@@ -2,6 +2,11 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.23 - 2026-12-28
+
+- The user guide in the app now explains how to download, install and update StintControl.
+- Nothing else changed. It works in the same team rooms as 0.3.22.
+
 ## 0.3.22 - 2026-12-27
 
 - StintIQ is now StintControl, because another product already uses the old name. The app and the team website have a new logo and a new app icon.
