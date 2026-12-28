@@ -54,7 +54,7 @@ Tyres, reserves and the driver swap time stay as they were in the earlier plan. 
 
 Decimals can use a point or a comma.
 
-The **Strategy** tab shows one row per stint. **Starts** is the time of the stop before the stint, as a clock time or, without a race start, as race time. **Add L**, **Service s** and **Pit loss s** describe the stop before that stint. **Fuel left L** is what remains at the end of it. The lines at the top show the laps left, the number of stops, and the fuel use you would need to go one lap further.
+The **Strategy** tab shows one row per stint. **Starts** is the time of the stop before the stint, as a clock time or, without a race start, as race time. **Add L**, **Service s** and **Pit loss s** describe the stop before that stint. **Fuel left L** is what remains at the end of it. **Tyres left** counts the available tyres after that stop, if you entered **Available tyres**. A red number below zero means that tyres are missing. **Driver swap s** is the extra time for a driver change at that stop, as entered in **Driver swap (s)**. It is 0 if the driver stays. The lines at the top show the laps left, the number of stops, and the fuel use you would need to go one lap further.
 
 To try it, use 120 minutes, a 100 L tank and one driver with 100-second laps and 3.2 L per lap in a fuel-only class. The plan is 71 laps with 2 stops.
 

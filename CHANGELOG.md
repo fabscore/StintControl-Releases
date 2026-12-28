@@ -2,6 +2,11 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.32 - 2026-12-28
+
+- The table in Strategy has the new column Tyres left. It shows how many of the available tyres remain after each stop. A number below zero is red and means that tyres are missing.
+- The column "Swap s" is now called "Driver swap s". It shows the extra seconds for a driver change that you entered in Strategy.
+
 ## 0.3.31 - 2026-12-28
 
 - Stints counts the tyres. The line above the blocks shows how many of the available tyres the plan uses, and every block shows how many are left after its stop.
