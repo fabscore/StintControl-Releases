@@ -6,11 +6,11 @@ Words in **bold** are names you will see in the app. The names and numbers in th
 
 ## What it can and can't do yet
 
-- Planning works for races with a time limit, a lap limit or both, in all classes: LMGT3, Hypercar, LMP2, LMP3 and GTE.
+- Planning works for races with a time limit in all classes: LMGT3, Hypercar, LMP2, LMP3 and GTE. Live data also follows races with a lap limit.
 - Live tracking follows the team car through driver changes and garage visits. Each teammate can do this on their own PC while they are in the session.
 - While a teammate drives, LMU sends laps, stops and virtual energy, but no litres and no tyre wear. For LMP2, LMP3 and GTE, the fuel forecast then needs numbers from the driver.
 - Live tracking has been tested with simulated races only. Pit stops and driver changes have not yet been checked in a real team race. Compare them with what LMU shows before you rely on them.
-- Optional driver time limits and available tyres are checked against the full plan only. Driver swap duration is an estimate; weather, safety car planning and repairs remain outside the plan.
+- The available tyres, the hours in Availability and the fair share are checked against the full plan only. Driver swap duration is an estimate; weather, safety car planning and repairs remain outside the plan.
 - The app never controls the car or changes anything in LMU.
 
 ## Install and start
@@ -41,7 +41,7 @@ Select **New race** at the top of **Race setup**. At the first start it opens by
 
 **Next** and **Create race** stay locked until all fields are filled in. The line above the buttons names the field to correct. **Create race** calculates the plan, saves it in **Plans** and opens **Stints**. The plan you had open stays in **Plans** as "Before new race". **Cancel** changes nothing.
 
-Tyres, reserves and the driver swap time stay as they were in the earlier plan. Limits per driver and fixed stints start empty.
+Tyres, reserves and the driver swap time stay as they were in the earlier plan. Fixed stints start empty.
 
 ### Enter the values yourself
 
@@ -86,7 +86,7 @@ You do not have to assign every stint. The app gives each stint a driver from th
 - Drag a driver name onto a block to give this stint to that driver.
 - Select a block and press Ctrl and the left or right arrow key to move it without the mouse.
 
-After the first change every stint has a fixed driver, so nothing else moves. **Choose drivers automatically** hands the choice back to the app and keeps lap limits and tyres. The drivers take turns, marked "(automatic)" in the table, and can change when you change the plan. If taking turns breaks a limit or does not fit the hours in **Availability**, the app looks for another order and keeps it. Select the button again after a larger change to the plan.
+After the first change every stint has a fixed driver, so nothing else moves. **Choose drivers automatically** hands the choice back to the app and keeps lap limits and tyres. The drivers take turns, marked "(automatic)" in the table, and can change when you change the plan. If taking turns does not fit the hours in **Availability**, the fair share rule or the tyres, the app looks for another order and keeps it. Select the button again after a larger change to the plan.
 
 **Stint table** below the blocks holds the same choices for exact values:
 
@@ -98,7 +98,7 @@ After the first change every stint has a fixed driver, so nothing else moves. **
 
 To set the tyres of every stop at once, choose a **Tyre strategy** above the table and select **Set for all stops**. Drivers and lap limits stay as they are.
 
-Optional Min total, Max total and Max continuous (minutes) in Drivers and **Available tyres** in **Strategy** (the total as in LMU, with the start set) enable advisory planned-race checks in Rules. They do not enforce event rules, account for already driven time or automatically optimize assignments.
+**Available tyres** in **Strategy** (the total as in LMU, with the start set) enables an advisory check of the planned race in **Rules**. It does not enforce event rules.
 
 You can take lap times from a finished session. Open **LMU results**, select **Open LMU results (.xml)**, pick a driver, then select **Add driver with this lap time**. Enter the fuel per lap in **Drivers** afterwards.
 
@@ -116,7 +116,7 @@ The hours are part of the shared plan and of plan files. In a team room everyone
 
 Open **Compare rotations** in **Stints** and select **Compare**. The list shows laps, stops and pit time of the current plan, a suggested rotation and exact single, double and triple stints. The suggestion tries several orders and may use another number of stints in a row than you set. It is a good order, not proven to be the best one. If a time stays uncovered, it says so. Pick a rotation to see its stints and warnings, then select **Use this rotation**. Lap limits and tyres stay. Changing an input clears the comparison. It covers the full race plan, not a race that is already running.
 
-Before the last stint, the driver only changes if refuelling fuel or VE takes longer than 25 seconds. With a shorter stop the car would wait for the driver change. Tyre changes do not count. The change stays if avoiding it costs another stop or breaks a limit in **Drivers**. The same rule applies to stints without a chosen driver. To change anyway, choose the driver in **Stints**.
+Before the last stint, the driver only changes if refuelling fuel or VE takes longer than 25 seconds. With a shorter stop the car would wait for the driver change. Tyre changes do not count. The change stays if avoiding it costs another stop, the fair share or somebody's hours in **Availability**. The same rule applies to stints without a chosen driver. To change anyway, choose the driver in **Stints**. **LIVE** checks the rule again at every line crossing, so the next driver can change when the last stop gets longer or shorter.
 
 ### Laps per driver and fair share
 
@@ -132,7 +132,7 @@ Choose the **Qualifying driver** at the top of **Stints**. With **Also starts th
 
 ### Race usage
 
-Open **Rules** > **Race usage** to inspect the current capture or a saved race. Driver totals are measured elapsed times from completed laps, including possible pit activity, not official driving-time measurements. Missing times, shared/partial laps and unknown attribution are marked. They do not automatically update series rule limits. Enter and save the total number of available tyres, with the start set, for the selected race (copy the planned value if appropriate). Observed wear changes yield estimated replacements; missing observations stay unknown. Select a stop and explicitly confirm 0–4 replacement wheels, or clear a confirmation to return to the estimate. The remaining estimate is withheld if the capture has gaps or an unresolved stop. Confirmations and starting inventory are saved with the identified race, separately from the plan.
+Open **Rules** > **Race usage** to inspect the current capture or a saved race. Driver totals are measured elapsed times from completed laps, including possible pit activity, not official driving-time measurements. Missing times, shared/partial laps and unknown attribution are marked. Enter and save the total number of available tyres, with the start set, for the selected race (copy the planned value if appropriate). Observed wear changes yield estimated replacements; missing observations stay unknown. Select a stop and explicitly confirm 0–4 replacement wheels, or clear a confirmation to return to the estimate. The remaining estimate is withheld if the capture has gaps or an unresolved stop. Confirmations and starting inventory are saved with the identified race, separately from the plan.
 
 ### Compare fuel saving
 
@@ -150,7 +150,7 @@ To use your own name, open **Plans**. Enter a **Plan name** and select **Save un
 
 To give a plan to a teammate, open it, select **Export plan** in **Plans** and send the file, for example by chat. Your teammate selects **Import plan**. The file holds race length, car, pit times, drivers, stints, the qualifying driver and the fair share option. The plan that was open before stays in **Plans** as "Before import".
 
-Reserves, swap duration, driver limits and available tyres are saved with the plan.
+Reserves, swap duration and available tyres are saved with the plan.
 
 ## Connect to LMU
 
@@ -177,9 +177,9 @@ Tick **Record this race for replay** before you connect if you want to check som
 
 **While you drive**
 
-The dashboard updates when you cross the line and when you leave the pits, not in between. It shows the driver, the next driver, laps to the stop, and the most fuel and energy you can use per lap. Orange means you must save to reach the planned stop. If fuel or energy won't last until then, the dashboard shows "Pit by lap" with the last lap you can reach while keeping your reserve.
+The dashboard updates when you cross the line and when you leave the pits, not in between. It shows the driver, the next driver, laps to the stop, and the most fuel and energy you can use per lap. Orange means you must save to reach the planned stop. If fuel or energy won't last until then, the dashboard shows "Pit by lap" with the last lap you can reach while keeping your reserve. On the way to the finish, **LIVE** asks for no extra stop as long as at least half of the reserve is left there. The card for the next stop then shows how much is left.
 
-The FUEL SAVING / EXTRA STINT LAP card shows the maximum fuel and VE use per lap to delay the projected next stop by one lap, keeping the configured reserves. The percentage is the reduction relative to measured consumption when enough clean laps are available, otherwise the planned rate. It refreshes at the same timing-line and pit-exit snapshots, does not recommend an extension beyond an explicit stint lap cap, and hides obsolete advice in the pits or when data is stale. Missing teammate fuel is marked unavailable; a VE-only target is not a confirmed combined range. The target is advisory, not a change to the pit call or proof of a saved stop. Check pace loss and remaining driver limits separately.
+The FUEL SAVING / EXTRA STINT LAP card shows the maximum fuel and VE use per lap to delay the projected next stop by one lap, keeping the configured reserves. The percentage is the reduction relative to measured consumption when enough clean laps are available, otherwise the planned rate. It refreshes at the same timing-line and pit-exit snapshots, does not recommend an extension beyond an explicit stint lap cap, and hides obsolete advice in the pits or when data is stale. Missing teammate fuel is marked unavailable; a VE-only target is not a confirmed combined range. The target is advisory, not a change to the pit call or proof of a saved stop. Check the pace loss separately.
 
 FINAL STINT / ESTIMATE shows the projected length of the last stint and its remaining laps. Before the final stop, the reference is the preceding driver's full-resource range with reserves. The card also shows the combined preceding and final stint length and the extra laps required against the available range (using current levels if the preceding stint is already underway). An amber border flags a final stint of at most three laps or a direct merge needing one to three additional laps. Missing resources or a stint cap are shown explicitly; use the fuel-saving scenario comparison to review whether earlier stints can absorb the laps. The warning is not a verified stop-saving strategy, and does not change the pit call or assignments.
 

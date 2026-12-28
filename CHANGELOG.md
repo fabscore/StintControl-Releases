@@ -2,6 +2,12 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.29 - 2026-12-28
+
+- The fields for minimum and maximum driving time in Drivers are gone, because LMU does not set such limits. Your saved plans still open.
+- LIVE no longer asks for a stop near the finish only to keep the full reserve. Without another stop, at least half of the reserve must be left at the finish. The dashboard shows how much that is.
+- LIVE decides again whether the driver changes before the last stint. If the last stop gets shorter or longer than planned, the next driver on the dashboard and in the team room follows. Drivers you chose in Stints stay.
+
 ## 0.3.28 - 2026-12-28
 
 - Stints now holds everything about drivers and stints, and the page Stint generator is gone. Qualifying driver and Stints in a row are at the top. Laps per driver and Compare rotations are next to the stint table.
