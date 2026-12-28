@@ -2,6 +2,13 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.26 - 2026-12-28
+
+- New race creates a race in three steps: track, class, length, date and start time, then the car, then the drivers. The dialog names the field that is still missing.
+- Car values come from your earlier plans for the same track, layout and class. Other values are marked as estimates.
+- The new plan is calculated, saved in Plans and shown in Stints. The plan you had open stays in Plans as "Before new race".
+- The dialog opens by itself when you start StintControl for the first time.
+
 ## 0.3.25 - 2026-12-28
 
 - Save plan locally now adds your plan to Plans, named after track, race length, date and class, for example "Road Atlanta-4h-2026-12-28-LMP2". Before, it only kept the plan for the next start and Plans stayed empty.

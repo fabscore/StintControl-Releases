@@ -31,6 +31,20 @@ To update, close StintControl and replace the files with those of the new versio
 
 Everything you prepare is in **Race setup**. Everything you need while driving is in **Race Dashboard**.
 
+### Create a race step by step
+
+Select **New race** at the top of **Race setup**. At the first start it opens by itself.
+
+1. Choose **Track**, **Layout** and **Car class**, then enter the **Race length**, the **Date** and the **Start time** of the green flag in your time zone. **Start now** enters the current time.
+2. Check **Tank size (L)**, **Transit (s)** and **Refill times**. The app offers the values of your earlier plan for the same track, layout and class. Without one it shows estimates that you need to check.
+3. Enter every driver with lap time and fuel per lap, and for LMGT3 and Hypercar also **VE per lap (%)**. Lap times can be entered as `1:10.5` or `70.5`.
+
+**Next** and **Create race** stay locked until all fields are filled in. The line above the buttons names the field to correct. **Create race** calculates the plan, saves it in **Plans** and opens **Stints**. The plan you had open stays in **Plans** as "Before new race". **Cancel** changes nothing.
+
+Tyres, reserves and the driver swap time stay as they were in the earlier plan. Limits per driver and fixed stints start empty.
+
+### Enter the values yourself
+
 1. Open **Race setup** > **Drivers** and add one row per driver with their name, lap time and fuel per lap. Use a realistic race pace, not your best lap. For LMGT3 and Hypercar, also enter **VE per lap (%)**. Every stint needs a driver, so there is no plan without one.
 2. Open **Strategy** and choose **TRACK**, **LAYOUT** and **CAR CLASS**. LMGT3 and Hypercar use fuel and virtual energy. The other classes use fuel only.
 3. Enter **Race length (min)** and **Tank size (L)**. The plan covers the full race and starts with a full tank. If you know when the race begins, also enter **Race start**, for example `2027-01-23 20:00`. It is the green flag in your time zone. Then every stint has a clock time, and teammates see it in their own time zone.
