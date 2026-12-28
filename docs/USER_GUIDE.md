@@ -94,11 +94,12 @@ After the first change every stint has a fixed driver, so nothing else moves. **
 2. Click the **Driver** cell and pick a driver.
 3. Use **Max laps** to stop earlier than the fuel allows.
 4. Click the **Tyres** cell and pick the tyres for the stop before that stint. "As in Strategy" uses the tyres ticked in **Strategy**.
-5. Select **Calculate strategy** again.
+
+The plan is calculated again when you leave a cell.
 
 To set the tyres of every stop at once, choose a **Tyre strategy** above the table and select **Set for all stops**. Drivers and lap limits stay as they are.
 
-**Available tyres** in **Strategy** (the total as in LMU, with the start set) enables an advisory check of the planned race in **Rules**. It does not enforce event rules.
+**Available tyres** in **Strategy** (the total as in LMU, with the start set) enables a check of the planned race. **Stints** shows how many tyres are used and how many are left after every stop. If the plan needs more than you have, the line above the blocks turns red and names the stop at which the tyres run out. **Rules** lists the same warning. It does not enforce event rules.
 
 You can take lap times from a finished session. Open **LMU results**, select **Open LMU results (.xml)**, pick a driver, then select **Add driver with this lap time**. Enter the fuel per lap in **Drivers** afterwards.
 

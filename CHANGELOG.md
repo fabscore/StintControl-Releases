@@ -2,6 +2,12 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.31 - 2026-12-28
+
+- Stints counts the tyres. The line above the blocks shows how many of the available tyres the plan uses, and every block shows how many are left after its stop.
+- If the plan needs more tyres than you entered in Available tyres, the line turns red and names the stop at which they run out. The blocks without enough tyres are marked too.
+- A change in Stint table is calculated at once. You no longer have to select Calculate strategy.
+
 ## 0.3.30 - 2026-12-28
 
 - New race also asks for the qualifying driver and has the option "Apply the LMU fair share rule".
