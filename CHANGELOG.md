@@ -2,6 +2,12 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.25 - 2026-12-28
+
+- Save plan locally now adds your plan to Plans, named after track, race length, date and class, for example "Road Atlanta-4h-2026-12-28-LMP2". Before, it only kept the plan for the next start and Plans stayed empty.
+- Saving again updates the plan you have open. A different plan with the same name is never replaced, the new one gets a number.
+- The line beside the button shows the name of the saved plan. If a plan cannot be saved, it says "Not saved" and why.
+
 ## 0.3.24 - 2026-12-28
 
 - StintControl has its own domain. The homepage is https://stintcontrol.com and the team room is https://team.stintcontrol.com.

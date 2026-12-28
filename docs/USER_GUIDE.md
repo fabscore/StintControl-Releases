@@ -130,9 +130,9 @@ Select **Find one less stop** to scan common fuel and VE reductions up to **Sear
 
 ## Save your plan
 
-Select **Save plan locally**. This plan opens at the next start, and saving again replaces it. StintControl also remembers the car values for each track, layout and class you save.
+Select **Save plan locally**. StintControl adds the plan to **Plans** and names it after track, race length, date and class, for example "Road Atlanta-4h-2026-12-28-LMP2". The date is the race start, or today if you entered none. Saving again updates the plan you have open. Another plan with the same name stays, and the new one gets a number. The last plan you saved here opens at the next start. The line beside the button shows the name, or why nothing was saved. StintControl also remembers the car values for each track, layout and class you save.
 
-To keep several plans, open **Plans**. Enter a **Plan name** and select **Save under this name**. Later, pick it from the list and select **Open plan**. **Delete plan** removes it.
+To use your own name, open **Plans**. Enter a **Plan name** and select **Save under this name**. Later, pick it from the list and select **Open plan**. **Delete plan** removes it.
 
 To give a plan to a teammate, open it, select **Export plan** in **Plans** and send the file, for example by chat. Your teammate selects **Import plan**. The file holds race length, car, pit times, drivers, stints, the qualifying driver and the fair share option. The plan that was open before stays in **Plans** as "Before import".
 
