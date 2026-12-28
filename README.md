@@ -1,5 +1,6 @@
 # StintControl
 
+stinstcontrol.com
 Endurance race strategy for Le Mans Ultimate. StintControl plans fuel, virtual energy, tyres and drivers for the whole race. It then follows your car, whoever in the team is driving.
 
 This repository holds the downloads and the user guide. The source code is not public.
