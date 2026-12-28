@@ -22,8 +22,8 @@ StintControl is still in development. Compare its numbers with the game before y
 | --- | --- |
 | [User guide](docs/USER_GUIDE.md) | How to plan a race and use the app |
 | [Changelog](CHANGELOG.md) | What is new |
-| [Homepage](https://stintcontrol.stintcontrol.workers.dev) | A short overview |
-| [Team room](https://stintcontrol-team.stintcontrol.workers.dev) | The live race and your next stint on your phone |
+| [Homepage](https://stintcontrol.com) | A short overview |
+| [Team room](https://team.stintcontrol.com) | The live race and your next stint on your phone |
 | [Discord](https://discord.gg/pKkBVHhJnx) | Questions, bug reports and ideas |
 
 ## Privacy
