@@ -2,6 +2,14 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.30 - 2026-12-28
+
+- New race also asks for the qualifying driver and has the option "Apply the LMU fair share rule".
+- The ticks next to the driver names in Stints are gone. Everyone in Drivers takes part. To leave somebody out, remove the driver in Drivers or mark the hours in Availability with No. A driver without a tick in an earlier plan takes part again.
+- With double or triple stints, a driver who only has time for one stint now gets one when you select "Choose drivers automatically". The others keep their number of stints in a row where possible. A driver gets no single stint if that would break the fair share rule.
+- Stints names the drivers who have no stint yet.
+- The last stint shows from which amount of fuel or VE a driver change fits into the last stop. Below that amount the change would take longer than refuelling.
+
 ## 0.3.29 - 2026-12-28
 
 - The fields for minimum and maximum driving time in Drivers are gone, because LMU does not set such limits. Your saved plans still open.

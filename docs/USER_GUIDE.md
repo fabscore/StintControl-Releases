@@ -37,7 +37,7 @@ Select **New race** at the top of **Race setup**. At the first start it opens by
 
 1. Choose **Track**, **Layout** and **Car class**, then enter the **Race length**, the **Date** and the **Start time** of the green flag in your time zone. **Start now** enters the current time.
 2. Check **Tank size (L)**, **Transit (s)** and **Refill times**. The app offers the values of your earlier plan for the same track, layout and class. Without one it shows estimates that you need to check. **Available tyres** is optional. Enter the total number as in LMU, with the set on the car at the start.
-3. Enter every driver with lap time and fuel per lap, and for LMGT3 and Hypercar also **VE per lap (%)**. Lap times can be entered as `1:10.5` or `70.5`.
+3. Enter every driver with lap time and fuel per lap, and for LMGT3 and Hypercar also **VE per lap (%)**. Lap times can be entered as `1:10.5` or `70.5`. Below the drivers you can choose the **Qualifying driver** and tick **Apply the LMU fair share rule**. Both can be changed later in **Stints**.
 
 **Next** and **Create race** stay locked until all fields are filled in. The line above the buttons names the field to correct. **Create race** calculates the plan, saves it in **Plans** and opens **Stints**. The plan you had open stays in **Plans** as "Before new race". **Cancel** changes nothing.
 
@@ -78,7 +78,7 @@ A reading from LMU never changes your plan by itself.
 
 ![The Stints page](images/stints.png)
 
-You do not have to assign every stint. The app gives each stint a driver from the list, in turn. **Stints in a row** sets single, double or triple stints. Untick a driver at the top of the page who does not take part.
+You do not have to assign every stint. The app gives each stint a driver from the list, in turn. **Stints in a row** sets single, double or triple stints. Everyone in **Drivers** takes part. To leave somebody out, remove the driver there or enter "No" in **Availability**. If a driver has no stint, the line above the blocks says so.
 
 **Stints** shows the plan as blocks with driver, time, laps and the stop before the stint. The plan is calculated again after every change:
 
@@ -86,7 +86,7 @@ You do not have to assign every stint. The app gives each stint a driver from th
 - Drag a driver name onto a block to give this stint to that driver.
 - Select a block and press Ctrl and the left or right arrow key to move it without the mouse.
 
-After the first change every stint has a fixed driver, so nothing else moves. **Choose drivers automatically** hands the choice back to the app and keeps lap limits and tyres. The drivers take turns, marked "(automatic)" in the table, and can change when you change the plan. If taking turns does not fit the hours in **Availability**, the fair share rule or the tyres, the app looks for another order and keeps it. Select the button again after a larger change to the plan.
+After the first change every stint has a fixed driver, so nothing else moves. **Choose drivers automatically** hands the choice back to the app and keeps lap limits and tyres. The drivers take turns, marked "(automatic)" in the table, and can change when you change the plan. If taking turns does not fit the hours in **Availability**, the fair share rule or the tyres, or leaves a driver without a stint, the app looks for another order and keeps it. Select the button again after a larger change to the plan.
 
 **Stint table** below the blocks holds the same choices for exact values:
 
@@ -108,7 +108,7 @@ You can take lap times from a finished session. Open **LMU results**, select **O
 2. Open **Availability** and click through the race. **Slot length** is 60 minutes, or choose 15 or 30.
 3. Click a slot to change it from "Yes" to "No" or "Maybe". Hold the mouse button to mark several slots. A white frame shows who drives by the current plan.
 
-An unmarked slot counts as "Yes". The hours belong to the real time, so they stay right if you move the race start. A stint outside the hours of its driver is marked in **Stints** and listed in **Rules**. Select **Choose drivers automatically** in **Stints** to plan around the hours. It goes around "No" and uses "Maybe" only when nobody else can drive.
+An unmarked slot counts as "Yes". The hours belong to the real time, so they stay right if you move the race start. A stint outside the hours of its driver is marked in **Stints** and listed in **Rules**. Select **Choose drivers automatically** in **Stints** to plan around the hours. It goes around "No" and uses "Maybe" only when nobody else can drive. A driver who has time for one stint only gets one, also with double or triple stints.
 
 The hours are part of the shared plan and of plan files. In a team room everyone can enter their own hours and select **Share plan with team**, one after the other. Everyone in the room can see them.
 
@@ -116,7 +116,7 @@ The hours are part of the shared plan and of plan files. In a team room everyone
 
 Open **Compare rotations** in **Stints** and select **Compare**. The list shows laps, stops and pit time of the current plan, a suggested rotation and exact single, double and triple stints. The suggestion tries several orders and may use another number of stints in a row than you set. It is a good order, not proven to be the best one. If a time stays uncovered, it says so. Pick a rotation to see its stints and warnings, then select **Use this rotation**. Lap limits and tyres stay. Changing an input clears the comparison. It covers the full race plan, not a race that is already running.
 
-Before the last stint, the driver only changes if refuelling fuel or VE takes longer than 25 seconds. With a shorter stop the car would wait for the driver change. Tyre changes do not count. The change stays if avoiding it costs another stop, the fair share or somebody's hours in **Availability**. The same rule applies to stints without a chosen driver. To change anyway, choose the driver in **Stints**. **LIVE** checks the rule again at every line crossing, so the next driver can change when the last stop gets longer or shorter.
+Before the last stint, the driver only changes if refuelling fuel or VE takes longer than 25 seconds. With a shorter stop the car would wait for the driver change. Tyre changes do not count. The change stays if avoiding it costs another stop, the fair share or somebody's hours in **Availability**. The same rule applies to stints without a chosen driver. The last block in **Stints** shows the amount of fuel or VE above which refuelling takes that long with your car. Point at the hint to see the planned time. To change anyway, choose the driver in **Stints**. **LIVE** checks the rule again at every line crossing, so the next driver can change when the last stop gets longer or shorter.
 
 ### Laps per driver and fair share
 
