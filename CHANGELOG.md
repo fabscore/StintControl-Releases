@@ -2,6 +2,13 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.24 - 2026-12-28
+
+- StintControl has its own domain. The homepage is https://stintcontrol.com and the team room is https://team.stintcontrol.com.
+- The app uses the new team room address. Your rooms stay the same, and versions from 0.3.22 on keep working together with this one.
+- On the phone, join your room once more at the new address.
+- The team room page links to the homepage and to Discord.
+
 ## 0.3.23 - 2026-12-28
 
 - The user guide in the app now explains how to download, install and update StintControl.

@@ -187,7 +187,7 @@ Your team needs one room on the team server. StintControl knows its address, so 
 2. Everyone opens **Team room** in StintControl, enters **Your name (shown to your team)**, **Room name** and **Room password**, and selects **Join team room**.
 3. One person prepares the plan in **Race setup** and selects **Share plan with team**. The others receive it within about 15 seconds. Share again after every change.
 4. Everyone selects **Connect to LMU** before the start. StintControl finds the car of the current driver by itself. If it does not, pick it in **Team car**.
-5. Select **Open team dashboard**, or open `https://stintcontrol-team.stintcontrol.workers.dev` on a phone, and join the same room there.
+5. Select **Open team dashboard**, or open `https://team.stintcontrol.com` on a phone, and join the same room there.
 
 The PC of the current driver sends every 15 seconds. LMU tells StintControl who controls the car, so after a driver change the next driver's PC takes over within a few seconds. If the former driver's PC has crashed, it takes about 30 seconds. Until then the dashboard shows the last known values as stale. Fuel and energy are current readings. Laps, targets and the pit lap come from the last crossing, and there is no forecast while the car is in the pits.
 
