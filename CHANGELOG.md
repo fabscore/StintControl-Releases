@@ -2,6 +2,16 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.28 - 2026-12-28
+
+- Stints now holds everything about drivers and stints, and the page Stint generator is gone. Qualifying driver and Stints in a row are at the top. Laps per driver and Compare rotations are next to the stint table.
+- Tick a driver at the top of Stints to take part in the race. The second driver table is gone.
+- Choose drivers automatically replaces Generate proposal. The drivers take turns, and if that breaks a limit or somebody's hours, the app looks for another order.
+- A new qualifying driver who also starts the race replaces the driver you chose for stint 1 before.
+- Availability starts with slots of 60 minutes.
+- Available tyres now takes the total number as in LMU, with the set on the car at the start. This applies to Strategy, New race and Race usage. The overview counts the start set too.
+- Plans you saved earlier show their number plus the 4 tyres of the start set. If you already entered the total from LMU, correct the number once.
+
 ## 0.3.27 - 2026-12-28
 
 - Available spare tyres now sits right below Tank size in Strategy, and New race asks for it too. The overview shows how many of them the plan uses.
