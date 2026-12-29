@@ -2,6 +2,13 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.34 - 2026-12-29
+
+- New card TRAFFIC on the Race Dashboard in LIVE. It shows when you are stuck behind other cars and how much time you lose per lap against your free laps.
+- When you are stuck, LIVE checks whether a stop up to 5 laps from now gets you to the finish faster. It counts the time lost in traffic, the pit stop, and where you come back on track.
+- "Move the stop" changes the live forecast with all later stints. "Restore the planned stop" takes it back. Your saved plan stays unchanged.
+- Not yet checked in a real race. Compare the first calls with what you see in LMU.
+
 ## 0.3.33 - 2026-12-29
 
 - "Transit (s)" is now called "Drive-through loss (s)". It is still the time lost by driving through the pit lane without stopping.
