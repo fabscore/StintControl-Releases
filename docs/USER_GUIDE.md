@@ -48,7 +48,7 @@ Tyres, reserves and the driver swap time stay as they were in the earlier plan. 
 1. Open **Race setup** > **Drivers** and add one row per driver with their name, lap time and fuel per lap. Use a realistic race pace, not your best lap. For LMGT3 and Hypercar, also enter **VE per lap (%)**. Every stint needs a driver, so there is no plan without one.
 2. Open **Strategy** and choose **TRACK**, **LAYOUT** and **CAR CLASS**. LMGT3 and Hypercar use fuel and virtual energy. The other classes use fuel only.
 3. Enter **Race length (min)** and **Tank size (L)**. The plan covers the full race and starts with a full tank. If you know when the race begins, also enter **Race start**, for example `2027-01-23 20:00`. It is the green flag in your time zone. Then every stint has a clock time, and teammates see it in their own time zone.
-4. Enter **Drive-through loss (s)**. This is the time lost by driving through the pit lane without stopping. For most combinations of track, layout and class there is a reference. The line below it says whether it comes from online races or is an older estimate. Older estimates are often several seconds too long. Select **Use reference value** to copy the value, and check it for your event.
+4. Enter **Drive-through loss (s)**. This is the time lost by driving through the pit lane without stopping. For most combinations of track, layout and class there is a reference. The line below it says whether it comes from online races or is an older estimate. Older estimates are often several seconds too long. Select **Use reference value** to copy the value, and check it for your event. The button only appears when your value differs.
 5. Tick the tyres to change at every stop: **FL**, **FR**, **RL**, **RR**. One tyre, or two on the same axle, takes 5 seconds. Any other combination takes 12.
 6. Select **Calculate strategy**, or press Enter. The button is above every page of **Race setup**.
 
@@ -248,7 +248,7 @@ If you have not driven the car in this session, for example as an engineer or th
 **The race no longer matches the plan.** After an early stop, for example:
 
 1. Open **Race Dashboard** > **Pit exit**.
-2. Enter **Outgoing stint number**, **Completed laps**, **Time left (seconds)**, **Fuel at exit (L)** and, if shown, **VE at exit (%)**. Take all values from the same moment.
+2. Enter **Outgoing stint number**, **Completed laps**, **Time left**, **Fuel at exit (L)** and, if shown, **VE at exit (%)**. Take all values from the same moment. Enter the time like 4h33m20s or 4:33:20.
 3. Select **Apply correction**. The plan now runs from that point.
 
 **LIVE** pauses while a correction is active. Select **Restore original plan** to remove it. In a connected race, the correction is saved with the race.

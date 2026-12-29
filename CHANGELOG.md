@@ -2,6 +2,13 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.35 - 2026-12-29
+
+- Clearer overview above the Strategy table: laps, stops, pit loss, refuelling, tyres and race time are now tiles. Drivers, fair share and range stand below on labelled lines. Rule warnings only appear when there are any, with the text of the first one.
+- Enter "Time left" in Pit exit and MANUAL as 4h33m20s or 4:33:20. Plain seconds still work.
+- The reference for "Drive-through loss (s)" and its button now stand directly below the field. The button only appears when the reference differs from your value.
+- History is now a real table, so values stand under their headings. Lap times are shown as minutes and seconds. The new column "Details" shows added fuel and VE, changed tyres and notes.
+
 ## 0.3.34 - 2026-12-29
 
 - New card TRAFFIC on the Race Dashboard in LIVE. It shows when you are stuck behind other cars and how much time you lose per lap against your free laps.
