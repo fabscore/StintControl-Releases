@@ -36,7 +36,7 @@ Everything you prepare is in **Race setup**. Everything you need while driving i
 Select **New race** at the top of **Race setup**. At the first start it opens by itself.
 
 1. Choose **Track**, **Layout** and **Car class**, then enter the **Race length**, the **Date** and the **Start time** of the green flag in your time zone. **Start now** enters the current time.
-2. Check **Tank size (L)**, **Transit (s)** and **Refill times**. The app offers the values of your earlier plan for the same track, layout and class. Without one it shows estimates that you need to check. **Available tyres** is optional. Enter the total number as in LMU, with the set on the car at the start.
+2. Check **Tank size (L)**, **Drive-through loss (s)** and **Refill times**. The app offers the values of your earlier plan for the same track, layout and class. Without one it shows estimates that you need to check. **Available tyres** is optional. Enter the total number as in LMU, with the set on the car at the start.
 3. Enter every driver with lap time and fuel per lap, and for LMGT3 and Hypercar also **VE per lap (%)**. Lap times can be entered as `1:10.5` or `70.5`. Below the drivers you can choose the **Qualifying driver** and tick **Apply the LMU fair share rule**. Both can be changed later in **Stints**.
 
 **Next** and **Create race** stay locked until all fields are filled in. The line above the buttons names the field to correct. **Create race** calculates the plan, saves it in **Plans** and opens **Stints**. The plan you had open stays in **Plans** as "Before new race". **Cancel** changes nothing.
@@ -48,7 +48,7 @@ Tyres, reserves and the driver swap time stay as they were in the earlier plan. 
 1. Open **Race setup** > **Drivers** and add one row per driver with their name, lap time and fuel per lap. Use a realistic race pace, not your best lap. For LMGT3 and Hypercar, also enter **VE per lap (%)**. Every stint needs a driver, so there is no plan without one.
 2. Open **Strategy** and choose **TRACK**, **LAYOUT** and **CAR CLASS**. LMGT3 and Hypercar use fuel and virtual energy. The other classes use fuel only.
 3. Enter **Race length (min)** and **Tank size (L)**. The plan covers the full race and starts with a full tank. If you know when the race begins, also enter **Race start**, for example `2027-01-23 20:00`. It is the green flag in your time zone. Then every stint has a clock time, and teammates see it in their own time zone.
-4. Enter **Transit (s)**. This is the time lost by driving through the pit lane without stopping. For some combinations of track, layout and class there is a reference. Select **Use reference transit** to copy it, and check the value for your event.
+4. Enter **Drive-through loss (s)**. This is the time lost by driving through the pit lane without stopping. For most combinations of track, layout and class there is a reference. The line below it says whether it comes from online races or is an older estimate. Older estimates are often several seconds too long. Select **Use reference value** to copy the value, and check it for your event.
 5. Tick the tyres to change at every stop: **FL**, **FR**, **RL**, **RR**. One tyre, or two on the same axle, takes 5 seconds. Any other combination takes 12.
 6. Select **Calculate strategy**, or press Enter. The button is above every page of **Race setup**.
 
@@ -277,6 +277,10 @@ If a pit stop happened while StintControl was closed, use **Align live stint** t
 - **"Lane time unknown" after a stop**: StintControl did not see the whole pit visit. The stop still counts. If the stint number is wrong, use **Align live stint**.
 - **"Race not saved"**: Windows could not write the file, for example because the disk is full. StintControl keeps trying.
 - **Files cannot be replaced during an update**: StintControl is still open. Close it and try again.
+
+## Sources
+
+The references for the drive-through loss come from Lovely Track Data (`https://github.com/Lovely-Sim-Racing/lovely-track-data`) by Lovely Sim Racing, licensed under CC BY-NC-SA 4.0 (`https://creativecommons.org/licenses/by-nc-sa/4.0/`). Only the drive-through times for LMU are used, assigned to the layouts of this app.
 
 ## Where your data is
 

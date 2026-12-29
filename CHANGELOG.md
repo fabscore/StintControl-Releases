@@ -2,6 +2,13 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.33 - 2026-12-29
+
+- "Transit (s)" is now called "Drive-through loss (s)". It is still the time lost by driving through the pit lane without stopping.
+- New references for this value, from Lovely Track Data of 2026-12-29. They cover 39 of the 41 layouts instead of nine, for example 24 seconds for LMP2 at Road Atlanta.
+- Strategy and New race say where a reference comes from. Most come from online races. The others are older estimates, and the app then names what online races show for other classes in the same pit lane.
+- Your saved values stay. Select "Use reference value" in Strategy to take over a new value.
+
 ## 0.3.32 - 2026-12-28
 
 - The table in Strategy has the new column Tyres left. It shows how many of the available tyres remain after each stop. A number below zero is red and means that tyres are missing.
