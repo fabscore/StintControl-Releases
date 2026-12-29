@@ -1,6 +1,6 @@
 # StintControl
 
-[StintControl.com](https://stinstcontrol.com)
+[StintControl.com](https://stintcontrol.com)
 
 Endurance race strategy for Le Mans Ultimate. StintControl plans fuel, virtual energy, tyres and drivers for the whole race. It then follows your car, whoever in the team is driving.
 
