@@ -2,6 +2,12 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.38 - 2027-01-01
+
+- Race Monitor and Track map now use the seven LMU class reference colors and compact class codes supplied by Fabian: HY, P2, P2E, P3, GTE, GT3 and IC. ELMS LMP2 is distinguished from regular LMP2 in timing without changing its fuel-only strategy category.
+- A sortable position-change column shows class places gained (green up arrow), lost (red down arrow), unchanged (gray zero) or unknown. The reference is the observed grid, or the first available race reading if the grid was not seen.
+- Timing performance colors remain separate from class colors. Match the raw class identifiers with actual LMU scoring in the next live test.
+
 ## 0.3.37 - 2027-01-01
 
 - LIVE estimates the distance, time, fuel and virtual energy to the first timing line after a confirmed pit service. The first partial outlap counts once; pit loss is not charged twice. Ambiguous exits wait for a valid crossing or offer the manual pit-exit correction. Remote room-only forecasts wait for the next crossing.
