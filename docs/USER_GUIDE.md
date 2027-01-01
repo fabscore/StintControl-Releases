@@ -200,6 +200,18 @@ The gain is an estimate. It assumes that the traffic lasts until the planned sto
 - **LIVE** uses measured data from your car.
 - **MANUAL** uses numbers you type in.
 
+## Race Monitor and Pitboard
+
+Open Race Dashboard > Race Monitor while connected to an LMU session. The table shows the cars from local scoring, including class and overall position, driver, completed laps, class leader gap, interval to the same-class car ahead, last and best laps, sectors, pace, sampled session top speed and estimated current lap time. The team row has a contrasting background. Choose a class or Team class, sort a column by clicking its heading and choose 3 to 10 recent clean laps for pace (5 by default). An asterisk marks fewer eligible laps than requested. Unavailable fields are shown as a dash; car numbers are not yet verified.
+
+Green times are quicker than the median of known comparable times in their class, red are slower. For last laps and sectors, comparison requires observed clean data. Purple is reserved for the fastest valid known class lap or sector. Delta pace is competitor minus team: a negative number means the competitor is faster. Current lap prediction is available after sector 2 with at least three eligible observed final sectors from that driver, and is only an estimate.
+
+The Pitboard below the controls updates on each completed team lap. It shows the gap to the same-class car immediately ahead and behind, and the change since the preceding comparable lap. A smaller gap ahead or larger gap behind is a gain (green); the reverse is a loss (red). A neighbour change, lapped or unavailable gap, caution or interrupted observation clears the previous comparison. Select your team's car in Live data if necessary.
+
+Open Race Dashboard > Track map for a circular distance view and a circuit trace assembled from game positions during the session. Circuit geometry appears only with sufficient sampled coverage; unknown segments are not connected across gaps. Class colors follow red Hypercar, blue LMP2 and green LMGT3; other classes stay neutral until game colors are verified. Cars in the pit or garage are counted separately. A white outline marks the team. The colored bands represent equivalent relative track progress lost at constant pace: a planned service stop (blue) and a stop-and-go 30 seconds plus pit transit (gold). They are not actual pit-exit coordinates. A compatible calculated strategy and pace are required; missing estimates stay blank.
+
+Race Monitor is local only. It needs actual LMU scoring, and does not send other drivers' data to the team room or record a full field. Online validation of the reader is still pending.
+
 ## Share the race with your team
 
 Your team needs one room on the team server. StintControl knows its address, so there is nothing to set up.
@@ -242,6 +254,9 @@ If you have not driven the car in this session, for example as an engineer or th
 - **LMP2, LMP3 and GTE.** LMU sends no fuel level to your PC. In a team room, StintControl uses the level from the driver's PC. Without it, **LIVE** assumes a full tank at the start of the stint and marks the fuel as an estimate. Do not rely on the estimate after a short refuel. Ask the driver, choose **MANUAL** and enter the values.
 
 ## Correct a wrong stint or pit exit
+
+At a continuously observed, confirmed service exit the app uses actual completed laps, time and resource levels, and estimates the remaining distance to the next timing line. It charges only the corresponding fraction of normal lap pace and consumption and does not charge the just-completed stop again. The estimate is explicitly marked. A drive-through does not create another stint. If service, distance, fuel, energy or continuity cannot be established, the LIVE forecast waits or offers manual correction; the saved plan is unchanged. For manual correction optionally enter the percent of lap distance left to the timing line. Blank retains the old full-lap assumption. A PC outside the race session waits for the driver's next timing-line snapshot because the room does not send this distance.
+
 
 **The dashboard shows the wrong stint.** If you connected late, or StintControl missed a pit stop, it takes the stint from the team room, the lap list of LMU or your plan, and says so. If it is wrong, open **Dashboard settings**. In **LIVE** mode, enter the current stint in **Stint #** and the completed laps when it began in **Start lap (completed at exit)**. Then select **Align live stint**.
 

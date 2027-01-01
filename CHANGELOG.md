@@ -2,6 +2,14 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.37 - 2027-01-01
+
+- LIVE estimates the distance, time, fuel and virtual energy to the first timing line after a confirmed pit service. The first partial outlap counts once; pit loss is not charged twice. Ambiguous exits wait for a valid crossing or offer the manual pit-exit correction. Remote room-only forecasts wait for the next crossing.
+- New local Race Monitor with full-field scoring, class position and gaps, last and best laps, sectors, top speed, estimated current lap, and a selectable 3–10 clean-lap pace (default 5). The own team row stands out. Green and red compare to class median; purple marks the fastest valid known lap or sector only.
+- Pitboard shows the same-class cars ahead and behind at each completed team lap, with the change since the preceding comparable lap. Different neighbours, uncertain gaps or interruption reset the comparison.
+- Track map shows lap-distance positions, an in-memory trace made from observed circuit coordinates where covered, and equivalent time-loss arcs for a planned service stop and SG30. Unknown values stay blank; no imported circuit artwork or opponent data uploaded.
+- Full-field scoring offsets and class palette still require a real LMU race to confirm. The room/web Race Monitor is not yet included.
+
 ## 0.3.36 - 2027-01-01
 
 - Estimate the net pit loss after a complete, usable outlap. The original pit lane and stationary times remain visible. Enable measured pit loss in LIVE settings to use consistent measurements from the current race; otherwise keep the planned value.
