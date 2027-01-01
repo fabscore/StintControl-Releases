@@ -212,6 +212,8 @@ The Pitboard below the controls updates on each completed team lap. It shows the
 
 Open Race Dashboard > Track map for a circular distance view and a circuit trace assembled from game positions during the session. Circuit geometry appears only with sufficient sampled coverage; unknown segments are not connected across gaps. Class codes and colors follow the supplied official LMU reference: HY red, P2 blue, P2E orange, P3 purple, GTE amber, GT3 green, IC gray. Other classes stay neutral. These colors identify classes, not timing performance. Cars in the pit or garage are counted separately. A white outline marks the team. The colored bands represent equivalent relative track progress lost at constant pace: a planned service stop (blue) and a stop-and-go 30 seconds plus pit transit (gold). They are not actual pit-exit coordinates. A compatible calculated strategy and pace are required; missing estimates stay blank.
 
+In 0.3.41 automatic LMU HTTP lookups for pit service times and missed laps are paused to protect game responsiveness during session loading. Shared-memory live timing, observed pit visits and previously saved refill times remain available. History gaps stay visible. The app uses lower process priority and only refreshes visible timing views.
+
 Race Monitor is local only. It needs actual LMU scoring, and does not send other drivers' data to the team room or record a full field. Online validation of the reader is still pending.
 
 ## Share the race with your team

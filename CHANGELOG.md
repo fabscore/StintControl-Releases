@@ -2,6 +2,12 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.41 - 2027-01-01
+
+- Critical session-loading performance fix: live UI updates are bounded and use background dispatcher priority. Hidden timing tables, track maps, race usage and history no longer rebuild for every live update.
+- The companion app runs below normal process priority, polls loading/empty sessions less often and cancels without rendering when closed. Current-schema database reads no longer reserve a writer lock.
+- Automatic LMU HTTP lookups for pit service times and missed lap backfill are temporarily disabled as a precaution. Live shared-memory timing, pit detection and saved refill data remain available.
+
 ## 0.3.40 - 2027-01-01
 
 - Race Monitor shows S1 and S2 immediately when reported by LMU, with a dot identifying current-lap splits. S3 remains the last completed sector.
