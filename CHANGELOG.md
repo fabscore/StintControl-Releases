@@ -2,6 +2,10 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.36 - 2027-01-01
+
+- Estimate the net pit loss after a complete, usable outlap. The original pit lane and stationary times remain visible. Enable measured pit loss in LIVE settings to use consistent measurements from the current race; otherwise keep the planned value.
+
 ## 0.3.35 - 2026-12-29
 
 - Clearer overview above the Strategy table: laps, stops, pit loss, refuelling, tyres and race time are now tiles. Drivers, fair share and range stand below on labelled lines. Rule warnings only appear when there are any, with the text of the first one.
