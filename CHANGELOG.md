@@ -2,6 +2,12 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.40 - 2027-01-01
+
+- Race Monitor shows S1 and S2 immediately when reported by LMU, with a dot identifying current-lap splits. S3 remains the last completed sector.
+- Gap to class leader and Interval show available official race gaps from lap zero, lap deficits, and a marked timing-line fallback when both cars crossed the same lap. Practice and qualifying compare best laps in class.
+- Current lap prediction starts after S1 with a usable reference and refines after S2. It uses recent clean sector samples or the SDK best-lap reference, and remains blank when unavailable or invalid.
+
 ## 0.3.39 - 2027-01-01
 
 - Create a team room directly in StintControl: enter your name, a new room name and a password in Team room and select Create team room. You join the new room at once. The owner key appears below with a copy button. Save it, because it is not stored on your PC. Creating a room on the team dashboard page still works.
