@@ -2,6 +2,11 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.44 - 2027-01-01
+
+- Recover missed race laps from LMU after 15 seconds of stable green running, only when a history gap exists. One request per race per connection, six-second deadline, eight MB response limit, no automatic retry. Loading, stale readings, pit lane and session changes cannot start or accept a request.
+- Recovered laps are marked as missed, do not contribute to fuel or pace samples, and are included in the saved history immediately. All previous performance protections remain.
+
 ## 0.3.43 - 2027-01-01
 
 - Automatic pit service timing lookup is enabled once per local car per connection after 15 seconds of stable practice or qualifying. It shares the manual request guard, six-second deadline and cancellation; no automatic retry, including after an error. Manual retry remains available.
