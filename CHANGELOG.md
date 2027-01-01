@@ -2,6 +2,11 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.45 - 2027-01-01
+
+- Recognize LMU's short Hypercar class name "Hyper": no fallback to the selected fuel-only LMP2 class, virtual energy remains available, and the guarded pit service timing lookup can start.
+- Show the reason the pit service timing lookup is waiting (session, garage, local control, unknown class, telemetry clock or stability countdown). Equivalent class aliases share the same one-attempt guard. No relaxation of loading or performance safeguards.
+
 ## 0.3.44 - 2027-01-01
 
 - Recover missed race laps from LMU after 15 seconds of stable green running, only when a history gap exists. One request per race per connection, six-second deadline, eight MB response limit, no automatic retry. Loading, stale readings, pit lane and session changes cannot start or accept a request.
