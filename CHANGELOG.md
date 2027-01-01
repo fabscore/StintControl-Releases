@@ -2,6 +2,11 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.42 - 2027-01-01
+
+- Manual pit service timing lookup in Live data, available after 15 seconds of stable local practice or qualifying. One click starts one bounded request, without retries or changes to the selected plan.
+- The loading/performance protections of 0.3.41 remain in place. Automatic LMU HTTP lookups and missed lap backfill remain disabled while the manual lookup is tested.
+
 ## 0.3.41 - 2027-01-01
 
 - Critical session-loading performance fix: live UI updates are bounded and use background dispatcher priority. Hidden timing tables, track maps, race usage and history no longer rebuild for every live update.
