@@ -218,8 +218,8 @@ Race Monitor is local only. It needs actual LMU scoring, and does not send other
 
 Your team needs one room on the team server. StintControl knows its address, so there is nothing to set up.
 
-1. One person selects **Open team dashboard** in **Team room**, creates a room and sends the room name and password to the team. Use a long password. The page also shows an owner key once. Keep it private.
-2. Everyone opens **Team room** in StintControl, enters **Your name (shown to your team)**, **Room name** and **Room password**, and selects **Join team room**.
+1. One person opens **Team room** in StintControl, enters **Your name (shown to your team)**, a new **Room name** and a **Room password** with at least 4 characters, and selects **Create team room**. Use a long password. StintControl joins the new room at once. Send the room name and password to the team. Select **Copy owner key** and save the key privately. It is not stored and disappears when you close StintControl. You need it on the team dashboard page to change the password or delete the room. You can also create the room on that page.
+2. Everyone else opens **Team room** in StintControl, enters **Your name (shown to your team)**, **Room name** and **Room password**, and selects **Join team room**.
 3. One person prepares the plan in **Race setup** and selects **Share plan with team**. The others receive it within about 15 seconds. Share again after every change.
 4. Everyone selects **Connect to LMU** before the start. StintControl finds the car of the current driver by itself. If it does not, pick it in **Team car**.
 5. Select **Open team dashboard**, or open `https://team.stintcontrol.com` on a phone, and join the same room there.

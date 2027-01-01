@@ -2,6 +2,10 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.39 - 2027-01-01
+
+- Create a team room directly in StintControl: enter your name, a new room name and a password in Team room and select Create team room. You join the new room at once. The owner key appears below with a copy button. Save it, because it is not stored on your PC. Creating a room on the team dashboard page still works.
+
 ## 0.3.38 - 2027-01-01
 
 - Race Monitor and Track map now use the seven LMU class reference colors and compact class codes supplied by Fabian: HY, P2, P2E, P3, GTE, GT3 and IC. ELMS LMP2 is distinguished from regular LMP2 in timing without changing its fuel-only strategy category.
