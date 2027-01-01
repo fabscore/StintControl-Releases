@@ -2,6 +2,12 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.3.43 - 2027-01-01
+
+- Automatic pit service timing lookup is enabled once per local car per connection after 15 seconds of stable practice or qualifying. It shares the manual request guard, six-second deadline and cancellation; no automatic retry, including after an error. Manual retry remains available.
+- LMU responses missing required fields now identify the exact field instead of a generic dictionary error. Fuel-only classes no longer require virtual-energy fields. Invalid responses are not saved, and the car-list request is skipped if the first response fails validation.
+- Missed-lap REST backfill remains paused; all session-loading performance protections remain.
+
 ## 0.3.42 - 2027-01-01
 
 - Manual pit service timing lookup in Live data, available after 15 seconds of stable local practice or qualifying. One click starts one bounded request, without retries or changes to the selected plan.
