@@ -2,6 +2,23 @@
 
 What changed for the people using StintControl, newest first. This list starts with the first public version.
 
+## 0.4.0 - 2027-01-02
+
+StintControl has a new app. It keeps what 0.3 could do, and planning, dashboard and team room use the same calculation as before.
+
+**Before you update:** the new app needs the .NET 10 Desktop Runtime for x64 and the WebView2 Runtime, which Windows 11 already has. Your plans, pit times and races of 0.3 are copied at the first start. The data of 0.3 stays as it is.
+
+- **Live timing** shows every car with gaps, sectors, pace and a track map. Columns can be moved, resized and hidden, and the text size can be changed. The map fits to the right of the table or below it.
+- **Nearby rivals** shows the cars around you in your class with their stint laps.
+- **Against the original plan** compares finish, stops and every stint with the plan you started with.
+- **Forecast from the last clean laps:** choose 3, 5 or 10 laps, and let newer laps count more when the track changes.
+- **Fuel saving** compares the plan with economical laps, a saved stop and an earlier or later stop.
+- **Team room:** a plan of a teammate waits while you have changes of your own, and a table shows what it would change. Teammates can follow the live timing if the driver allows it, and get the exact fuel, VE and time at the pit exit. Everybody with 0.3 can still join.
+- Engineers without Windows plan and follow the race in the browser.
+- **Save a report:** select the version at the top right when something goes wrong. It holds the logs of this PC. Nothing is sent by itself.
+
+Live data has been tested with simulated races only. Compare it with LMU before you rely on it.
+
 ## 0.3.45 - 2027-01-01
 
 - Recognize LMU's short Hypercar class name "Hyper": no fallback to the selected fuel-only LMP2 class, virtual energy remains available, and the guarded pit service timing lookup can start.
